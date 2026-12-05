@@ -23,45 +23,42 @@ export default function ProgramsPage() {
         </div>
       </section>
 
-      {/* Editorial grid: feature + tall, three equal, full-width anchor — every row fills completely */}
+      {/* Split-card grid: featured opener + two-column split cards + full-width anchor */}
       <section className="mx-auto max-w-7xl px-4 py-14">
-        <div className="grid gap-5 md:grid-cols-6">
+        <div className="grid gap-5 md:grid-cols-2">
           <ProgramCard
             p={PROGRAMS[0]}
             index={0}
+            wide
             showWhoFor
-            className="min-h-[26rem] md:col-span-4"
+            className="md:col-span-2"
           />
           <ProgramCard
             p={PROGRAMS[1]}
             index={1}
             showWhoFor
-            className="min-h-[26rem] md:col-span-2"
           />
           <ProgramCard
             p={PROGRAMS[2]}
             index={2}
             showWhoFor
-            className="min-h-[22rem] md:col-span-2"
           />
           <ProgramCard
             p={PROGRAMS[3]}
             index={3}
             showWhoFor
-            className="min-h-[22rem] md:col-span-2"
           />
           <ProgramCard
             p={PROGRAMS[4]}
             index={4}
             showWhoFor
-            className="min-h-[22rem] md:col-span-2"
           />
           <ProgramCard
             p={PROGRAMS[5]}
             index={5}
             wide
             showWhoFor
-            className="md:col-span-6"
+            className="md:col-span-2"
           />
         </div>
 

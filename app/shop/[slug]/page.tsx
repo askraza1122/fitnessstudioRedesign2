@@ -58,6 +58,57 @@ export default async function ProductPage({
         </div>
       </div>
 
+      {product.media && (
+        <section className="mt-16">
+          <h2 className="font-display text-3xl text-neutral-900 md:text-4xl">
+            From the <span className="text-red-700">Future Fest expo</span>
+          </h2>
+          <p className="mt-2 max-w-2xl text-neutral-600">
+            Real customers with this product at our expo stall in Lahore.
+          </p>
+          {product.media.photos && (
+            <div className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
+              {product.media.photos.map((ph) => (
+                <figure
+                  key={ph.src}
+                  className="group overflow-hidden rounded-[1.5rem] border border-neutral-200 bg-white shadow-sm"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={ph.src}
+                    alt={ph.caption}
+                    className="aspect-[4/5] w-full object-cover transition duration-500 group-hover:scale-105"
+                  />
+                  <figcaption className="p-3 text-xs font-medium leading-relaxed text-neutral-600">
+                    {ph.caption}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          )}
+          {product.media.videos && (
+            <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {product.media.videos.map((v) => (
+                <figure
+                  key={v.src}
+                  className="overflow-hidden rounded-[1.5rem] border border-neutral-200 bg-white shadow-sm"
+                >
+                  <video
+                    controls
+                    preload="metadata"
+                    src={v.src}
+                    className="aspect-video w-full bg-neutral-900 object-cover"
+                  />
+                  <figcaption className="p-3 text-xs font-medium leading-relaxed text-neutral-600">
+                    {v.caption}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          )}
+        </section>
+      )}
+
       <h2 className="mt-20 font-display text-4xl text-neutral-900">You may also like</h2>
       <div className="mt-8 grid gap-6 sm:grid-cols-3">
         {others.map((p) => (

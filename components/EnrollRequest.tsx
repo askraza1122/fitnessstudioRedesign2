@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useSession } from "next-auth/react";
 import { usePricing } from "./PricingContext";
-import { PKR_TIERS, formatPkr } from "@/lib/data";
+import { tiersForProgram, formatPkr } from "@/lib/data";
 
 type EnrollmentState = {
   status: string;
@@ -27,7 +27,8 @@ export default function EnrollRequest({
 }) {
   const { data: session, status: sessionStatus } = useSession();
   const { flatPrice } = usePricing();
-  const [tierKey, setTierKey] = useState(PKR_TIERS[0].key);
+  const tiers = tiersForProgram(courseSlug);
+  const [tierKey, setTierKey] = useState(tiers[0].key);
   const [current, setCurrent] = useState<EnrollmentState | null>(null);
   const [checking, setChecking] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -175,7 +176,7 @@ export default function EnrollRequest({
         </p>
       ) : (
         <div className="mt-3 space-y-2">
-          {PKR_TIERS.map((tier) => (
+          {tiers.map((tier) => (
             <button
               key={tier.key}
               onClick={() => setTierKey(tier.key)}

@@ -70,7 +70,9 @@ export async function POST(req: Request) {
     currency = "AED";
   } else {
     currency = "PKR";
-    tier = String(body.tier ?? "one_to_one");
+    // The frontend sends PKR tier keys ("one-to-one", "group", "home");
+    // normalize hyphens so "one-to-one" matches the stored "one_to_one".
+    tier = String(body.tier ?? "one_to_one").replace(/-/g, "_");
     if (!(PKR_TIERS as readonly string[]).includes(tier)) {
       return NextResponse.json(
         { error: "tier must be one_to_one, group or home." },

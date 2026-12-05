@@ -26,9 +26,23 @@ export type PkrTier = {
 
 export const PKR_TIERS: PkrTier[] = [
   { key: "one-to-one", label: "One-to-One", price: 15000, note: "Personal session with the trainer" },
-  { key: "group", label: "Group of 5", price: 5000, note: "Per head, when a group of 5 is formed" },
+  { key: "group", label: "Group of 5", price: 8000, note: "Per head, when a group of 5 is formed" },
   { key: "home", label: "Home-Based Trainer", price: 30000, note: "Trainer visits your home" },
 ];
+
+/** Prenatal Yoga has its own PKR pricing (client-confirmed 2026-12-05):
+    individual Rs 10,000, group of 5 Rs 7,500 per head, home trainer Rs 30,000.
+    KSA (200 SAR) and UAE (200 AED) flat prices are unchanged for all programs. */
+export const PRENATAL_PKR_TIERS: PkrTier[] = [
+  { key: "one-to-one", label: "One-to-One", price: 10000, note: "Personal session with the trainer" },
+  { key: "group", label: "Group of 5", price: 7500, note: "Per head, when a group of 5 is formed" },
+  { key: "home", label: "Home-Based Trainer", price: 30000, note: "Trainer visits your home" },
+];
+
+/** The PKR tiers that apply to one program — prenatal yoga has its own. */
+export function tiersForProgram(slug: string): PkrTier[] {
+  return slug === "prenatal-yoga" ? PRENATAL_PKR_TIERS : PKR_TIERS;
+}
 
 export function formatPkr(n: number) {
   return `Rs ${n.toLocaleString("en-PK")}`;
@@ -67,7 +81,7 @@ export const PROGRAMS: Program[] = [
     photos: [
       { src: "/media/IMG-20261114-WA0056-enhanced.webp", caption: "Self-defense demonstration" },
       { src: "/media/IMG-20261127-WA0040.jpg", caption: "Self-defense training — group photo" },
-      { src: "/media/IMG-20261114-WA0035.jpg", caption: "Self-defense training collage" },
+      { src: "/media/self-defense-training-still.jpg", caption: "Self-defense training — group practice (still from a real training video)" },
     ],
     videos: [
       { src: "/videos/VID-20261114-WA0023.mp4", caption: "Group practice session" },
@@ -163,6 +177,12 @@ export type Product = {
   wasPrice: number;
   image: string;
   blurb: string;
+  /** Real expo media for this product only — photos/videos where the product
+      itself is identifiable (Future Fest expo, Nov 2026). */
+  media?: {
+    photos?: { src: string; caption: string }[];
+    videos?: { src: string; caption: string }[];
+  };
 };
 
 export const PRODUCTS: Product[] = [
@@ -189,6 +209,11 @@ export const PRODUCTS: Product[] = [
     wasPrice: 2000,
     image: "/products/weight-loss-herbal-tea.png",
     blurb: "Herbal tea blend from Fitness Studio.",
+    media: {
+      videos: [
+        { src: "/videos/VID-20261205-WA0001.mp4", caption: "Future Fest expo — Fitness Studio stall (Powder & Tea)" },
+      ],
+    },
   },
   {
     slug: "natural-weight-loss-herbal-powder",
@@ -197,6 +222,19 @@ export const PRODUCTS: Product[] = [
     wasPrice: 2000,
     image: "/products/weight-loss-herbal-powder.png",
     blurb: "Herbal powder from Fitness Studio.",
+    media: {
+      photos: [
+        { src: "/media/IMG-20261127-WA0041.jpg", caption: "Future Fest expo — customers with the Herbal Powder" },
+        { src: "/media/IMG-20261127-WA0042.jpg", caption: "Future Fest expo — handing over the Herbal Powder" },
+        { src: "/media/IMG-20261128-WA0019.jpg", caption: "Future Fest expo — with the Herbal Powder" },
+        { src: "/media/IMG-20261128-WA0026.jpg", caption: "Future Fest expo — holding the Herbal Powder" },
+      ],
+      videos: [
+        { src: "/videos/VID-20261128-WA0032.mp4", caption: "Future Fest expo — customer testimonial" },
+        { src: "/videos/VID-20261128-WA0036.mp4", caption: "Future Fest expo — customer testimonial" },
+        { src: "/videos/VID-20261205-WA0001.mp4", caption: "Future Fest expo — Fitness Studio stall (Powder & Tea)" },
+      ],
+    },
   },
 ];
 
@@ -252,6 +290,16 @@ export const STATS = [
 ];
 
 /* ------------------------------ media / gallery ----------------------------- */
+
+/* Video testimonials — real customers speaking to camera at the Future Fest
+   expo (WhatsApp export, 27–28 Nov 2026). Shown under the text testimonials
+   on the homepage. Audio content was not transcribed; captions stay generic. */
+export const VIDEO_TESTIMONIALS: { src: string; caption: string }[] = [
+  { src: "/videos/VID-20261128-WA0028.mp4", caption: "Future Fest expo — customer testimonial" },
+  { src: "/videos/VID-20261128-WA0029.mp4", caption: "Future Fest expo — customer testimonial" },
+  { src: "/videos/VID-20261128-WA0033.mp4", caption: "Future Fest expo — customer testimonial" },
+  { src: "/videos/VID-20261128-WA0037.mp4", caption: "Future Fest expo — customer testimonial" },
+];
 
 export const AWARD_PHOTOS: { src: string; caption: string }[] = [
   { src: "/media/IMG-20261105-WA0049.jpg", caption: "Award ceremony — Enablers" },

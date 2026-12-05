@@ -9,6 +9,7 @@ import {
   PROGRAMS,
   STATS,
   TESTIMONIALS,
+  VIDEO_TESTIMONIALS,
   formatPkr,
   waLink,
 } from "@/lib/data";
@@ -265,34 +266,31 @@ export default function HomePage() {
             View all programs →
           </Link>
         </div>
-        {/* Editorial grid: feature + tall, three equal, full-width anchor — every row fills completely */}
-        <div className="mt-10 grid gap-5 md:grid-cols-6">
+        {/* Split-card grid: featured opener + two-column split cards + full-width anchor */}
+        <div className="mt-10 grid gap-5 md:grid-cols-2">
           <ProgramCard
             p={PROGRAMS[0]}
             index={0}
-            className="min-h-[26rem] md:col-span-4"
+            wide
+            className="md:col-span-2"
           />
           <ProgramCard
             p={PROGRAMS[1]}
             index={1}
-            className="min-h-[26rem] md:col-span-2"
           />
           <ProgramCard
             p={PROGRAMS[2]}
             index={2}
-            className="min-h-[22rem] md:col-span-2"
           />
           <ProgramCard
             p={PROGRAMS[3]}
             index={3}
-            className="min-h-[22rem] md:col-span-2"
           />
           <ProgramCard
             p={PROGRAMS[4]}
             index={4}
-            className="min-h-[22rem] md:col-span-2"
           />
-          <ProgramCard p={PROGRAMS[5]} index={5} wide className="md:col-span-6" />
+          <ProgramCard p={PROGRAMS[5]} index={5} wide className="md:col-span-2" />
         </div>
       </section>
 
@@ -308,6 +306,8 @@ export default function HomePage() {
           <p className="mt-3 max-w-2xl text-neutral-600">
             Every course is {COURSE_DURATION}. Flat 200 SAR per course in Saudi
             Arabia and 200 AED in the UAE — PKR tiers apply in Pakistan.
+            Prenatal Yoga has its own PKR pricing: individual Rs 10,000, group
+            of 5 Rs 7,500 per head.
           </p>
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {PKR_TIERS.map((t, i) => {
@@ -636,6 +636,32 @@ export default function HomePage() {
                   <span className="block font-bold text-neutral-900">{t.name}</span>
                   <span className="block text-sm text-neutral-500">{t.role}</span>
                 </span>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+
+        {/* Video testimonials — real customers at the Future Fest expo */}
+        <h3 className="mt-14 font-display text-3xl text-neutral-900 md:text-4xl">
+          Watch them <span className="text-red-700">say it</span>
+        </h3>
+        <p className="mt-2 max-w-2xl text-neutral-600">
+          Real customers, recorded at our Future Fest expo stall in Lahore.
+        </p>
+        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {VIDEO_TESTIMONIALS.map((v) => (
+            <figure
+              key={v.src}
+              className="overflow-hidden rounded-[2rem] border border-neutral-200 bg-white shadow-sm"
+            >
+              <video
+                controls
+                preload="metadata"
+                src={v.src}
+                className="aspect-[9/16] w-full bg-neutral-900 object-cover sm:aspect-[4/5]"
+              />
+              <figcaption className="p-4 text-sm font-medium text-neutral-700">
+                {v.caption}
               </figcaption>
             </figure>
           ))}

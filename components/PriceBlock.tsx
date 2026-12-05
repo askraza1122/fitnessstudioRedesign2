@@ -4,7 +4,7 @@ import { useState } from "react";
 import { usePricing } from "./PricingContext";
 import {
   COURSE_DURATION,
-  PKR_TIERS,
+  tiersForProgram,
   formatPkr,
   waLink,
   type Program,
@@ -13,7 +13,8 @@ import {
 /** Full geo-aware price block for a program detail page. */
 export function PriceBlock({ program }: { program: Program }) {
   const { flatPrice, regionLabel } = usePricing();
-  const [tierKey, setTierKey] = useState(PKR_TIERS[0].key);
+  const tiers = tiersForProgram(program.slug);
+  const [tierKey, setTierKey] = useState(tiers[0].key);
 
   if (flatPrice) {
     const message = `Hello Fitness Studio! I want to enroll in ${program.title} (${COURSE_DURATION}). Flat price: ${flatPrice.amount} ${flatPrice.code}. Please share the next steps.`;
@@ -43,7 +44,7 @@ export function PriceBlock({ program }: { program: Program }) {
     );
   }
 
-  const selected = PKR_TIERS.find((t) => t.key === tierKey) ?? PKR_TIERS[0];
+  const selected = tiers.find((t) => t.key === tierKey) ?? tiers[0];
   const message = `Hello Fitness Studio! I want to enroll in ${program.title} (${COURSE_DURATION}). ${selected.label}: ${formatPkr(selected.price)}. Please share the next steps.`;
 
   return (
@@ -52,7 +53,7 @@ export function PriceBlock({ program }: { program: Program }) {
         Course fee — choose your format
       </p>
       <div className="mt-4 space-y-3">
-        {PKR_TIERS.map((tier) => (
+        {tiers.map((tier) => (
           <button
             key={tier.key}
             onClick={() => setTierKey(tier.key)}
@@ -85,8 +86,9 @@ export function PriceBlock({ program }: { program: Program }) {
   );
 }
 
-/** Compact one-line price for program cards. */
-export function CoursePriceLine() {
+/** Compact one-line price for program cards — program-aware (prenatal yoga
+    has its own tiers). Shows the cheapest tier as "From … per head". */
+export function CoursePriceLine({ programSlug }: { programSlug?: string }) {
   const { flatPrice } = usePricing();
   if (flatPrice) {
     return (
@@ -95,9 +97,11 @@ export function CoursePriceLine() {
       </span>
     );
   }
+  const tiers = tiersForProgram(programSlug ?? "");
+  const from = Math.min(...tiers.map((t) => t.price));
   return (
     <span className="font-bold text-red-700">
-      From {formatPkr(5000)} per head
+      From {formatPkr(from)} per head
     </span>
   );
 }
