@@ -56,11 +56,12 @@ export default function AboutPage() {
             communities across Pakistan and abroad.
           </p>
           <p>
-            She is the Vice President of Integral Martial Arts, the first
-            female ambassador from the Muslim world for Taekwondo for
-            special-needs children, and holds international certifications from
-            Canada. She is also Pakistan&apos;s first female author of a
-            self-defense book.
+            She is the Finance Secretary of the Global Taekwondo Federation
+            (GTTF), Pakistan — a federation she has worked with for three
+            years — the first female ambassador from the Muslim world for
+            Taekwondo for special-needs children, and holds international
+            certifications from Canada. She is also Pakistan&apos;s first
+            female author of a self-defense book.
           </p>
           <p>
             Her work has been recognised with the National Summit Award, the
@@ -76,7 +77,7 @@ export default function AboutPage() {
           {[
             "Pakistan's first certified Para-Taekwondo instructor — Kukkiwon black belt, South Korea",
             "Certified yoga trainer — University of California",
-            "Vice President, Integral Martial Arts",
+            "Finance Secretary, Global Taekwondo Federation (GTTF), Pakistan",
             "First female ambassador from the Muslim world for Taekwondo for special-needs children",
             "International certifications from Canada",
             "Pakistan's first female author of a self-defense book",

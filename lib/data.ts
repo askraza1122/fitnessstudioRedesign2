@@ -66,7 +66,7 @@ export const PROGRAMS: Program[] = [
     imageNote: "Training photo from fitnessstudiopk.com",
     photos: [
       { src: "/media/IMG-20261114-WA0056-enhanced.webp", caption: "Self-defense demonstration" },
-      { src: "/media/IMG-20261114-WA0070.jpg", caption: "Women's self-defense class" },
+      { src: "/media/IMG-20261127-WA0040.jpg", caption: "Self-defense training — group photo" },
       { src: "/media/IMG-20261114-WA0035.jpg", caption: "Self-defense training collage" },
     ],
     videos: [
@@ -271,6 +271,9 @@ export const MOU_PHOTOS: { src: string; caption: string }[] = [
   { src: "/media/IMG-20261105-WA0043.jpg", caption: "MoU signing ceremony" },
   { src: "/media/IMG-20261105-WA0046.jpg", caption: "MoU signing ceremony" },
   { src: "/media/IMG-20261114-WA0088.jpg", caption: "MoU signing — Taekwondo federation" },
+  { src: "/media/IMG-20261125-WA0058.jpg", caption: "MoU signing — Superior University" },
+  { src: "/media/IMG-20261125-WA0059.jpg", caption: "MoU signing — Assistant Commissioner Raffia Haider" },
+  { src: "/media/IMG-20261127-WA0039.jpg", caption: "MoU signing — ESA Labs" },
 ];
 
 export const MOU_PARTNERS = [
@@ -324,7 +327,7 @@ export const POSTERS: { src: string; caption: string; upcoming?: boolean }[] = [
   {
     src: "/media/IMG-20261105-WA0053.jpg",
     caption: "Protect, Empower and Thrive — Qasim Ali Shah Foundation, Sat 28 Nov 2026, Allama Iqbal Town, Lahore",
-    upcoming: true,
+    upcoming: false,
   },
   { src: "/media/IMG-20261114-WA0037.jpg", caption: "Empowering Women — SheTechSpace, 8 March 2023" },
   { src: "/media/IMG-20261114-WA0038.jpg", caption: "Yoga Session at DM — Digital Mandee, 19 June 2023" },
