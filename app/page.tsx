@@ -688,12 +688,12 @@ export default function HomePage() {
             </Link>
           </div>
           <div className="mt-8 flex flex-wrap gap-3">
-            {MOU_PARTNERS.slice(0, 8).map((name) => (
+            {MOU_PARTNERS.slice(0, 8).map((p) => (
               <span
-                key={name}
+                key={p.name}
                 className="rounded-2xl border border-neutral-300 bg-white px-5 py-3 text-sm font-semibold text-neutral-700 transition hover:border-calm hover:text-calm"
               >
-                {name}
+                {p.name}
               </span>
             ))}
             <span className="rounded-2xl bg-calm px-5 py-3 text-sm font-bold text-white">

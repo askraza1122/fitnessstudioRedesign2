@@ -1,5 +1,31 @@
 import { MOU_IN_PROCESS, MOU_PARTNERS, MOU_PHOTOS } from "@/lib/data";
 
+// Monogram fallback for partners without a logo file (e.g. a person, not a company).
+// Skips titles and small words so "Asst. Commissioner Raffia Haider" -> "RH".
+function initials(name: string) {
+  const skip = new Set(["asst.", "assistant", "commissioner", "dr.", "mr.", "mrs.", "ul", "of", "and", "e", "&"]);
+  const words = name.split(" ").filter((w) => w && !skip.has(w.toLowerCase()));
+  if (words.length === 0) return "?";
+  if (words.length === 1) return words[0].slice(0, 2).toUpperCase();
+  return (words[0][0] + words[1][0]).toUpperCase();
+}
+
+function PartnerLogo({ name, logo }: { name: string; logo?: string }) {
+  if (logo) {
+    return (
+      <span className="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-neutral-200 bg-white p-1.5">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={logo} alt={`${name} logo`} className="max-h-full max-w-full object-contain" />
+      </span>
+    );
+  }
+  return (
+    <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-calm text-lg font-bold text-white">
+      {initials(name)}
+    </span>
+  );
+}
+
 export default function MouPartnersPage() {
   return (
     <div>
@@ -34,29 +60,32 @@ export default function MouPartnersPage() {
 
         <h2 className="mt-16 font-display text-4xl text-neutral-900">Our partners</h2>
         <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {MOU_PARTNERS.map((name) => (
+          {MOU_PARTNERS.map((p) => (
             <div
-              key={name}
-              className="rounded-[2rem] border border-neutral-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:border-calm hover:shadow-md"
+              key={p.name}
+              className="flex items-center gap-4 rounded-[2rem] border border-neutral-200 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:border-calm hover:shadow-md"
             >
-              <p className="flex items-center gap-2 font-bold text-neutral-900">
-                <span className="h-2 w-2 rounded-full bg-calm" />
-                {name}
-              </p>
-              <p className="mt-1 pl-4 text-sm text-neutral-500">MoU partner</p>
+              <PartnerLogo name={p.name} logo={p.logo} />
+              <div className="min-w-0">
+                <p className="font-bold leading-snug text-neutral-900">{p.name}</p>
+                <p className="mt-0.5 text-sm text-neutral-500">MoU partner</p>
+              </div>
             </div>
           ))}
         </div>
 
         <h2 className="mt-16 font-display text-4xl text-neutral-900">In process</h2>
         <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {MOU_IN_PROCESS.map((name) => (
+          {MOU_IN_PROCESS.map((p) => (
             <div
-              key={name}
-              className="rounded-[2rem] border border-dashed border-neutral-300 bg-neutral-50 p-5"
+              key={p.name}
+              className="flex items-center gap-4 rounded-[2rem] border border-dashed border-neutral-300 bg-neutral-50 p-4"
             >
-              <p className="font-bold text-neutral-900">{name}</p>
-              <p className="mt-1 text-sm text-neutral-500">MoU in process</p>
+              <PartnerLogo name={p.name} logo={p.logo} />
+              <div className="min-w-0">
+                <p className="font-bold leading-snug text-neutral-900">{p.name}</p>
+                <p className="mt-0.5 text-sm text-neutral-500">MoU in process</p>
+              </div>
             </div>
           ))}
         </div>

@@ -324,22 +324,25 @@ export const MOU_PHOTOS: { src: string; caption: string }[] = [
   { src: "/media/IMG-20261127-WA0039.jpg", caption: "MoU signing — ESA Labs" },
 ];
 
-export const MOU_PARTNERS = [
-  "ESA Labs",
-  "Superior University",
-  "Indus Hospital",
-  "Bizman Education & Immigration Consultant",
-  "Voice Society",
-  "Hidmat ul Nisa Welfare Foundation",
-  "KIPS Online School System",
-  "Fountain House",
-  "Pakistan Citizen Alliance",
-  "Door of Awareness",
-  "Hum Mishal-e-Rah",
-  "Asst. Commissioner Raffia Haider",
+export const MOU_PARTNERS: { name: string; logo?: string }[] = [
+  { name: "ESA Labs", logo: "/partners/esa-labs.png" },
+  { name: "Superior University", logo: "/partners/superior-university.png" },
+  { name: "Indus Hospital", logo: "/partners/indus-hospital.png" },
+  { name: "Bizman Education & Immigration Consultant", logo: "/partners/bizman-education.png" },
+  { name: "Voice Society", logo: "/partners/voice-society.png" },
+  { name: "Hidmat ul Nisa Welfare Foundation" },
+  { name: "KIPS Online School System", logo: "/partners/kips.png" },
+  { name: "Fountain House", logo: "/partners/fountain-house.png" },
+  { name: "Pakistan Citizen Alliance", logo: "/partners/pakistan-citizen-alliance.png" },
+  { name: "Door of Awareness", logo: "/partners/door-of-awareness.png" },
+  { name: "Hum Mishal-e-Rah", logo: "/partners/hum-mishal-e-rah.png" },
+  { name: "Asst. Commissioner Raffia Haider" },
 ];
 
-export const MOU_IN_PROCESS = ["Enablers", "Minhaj University"];
+export const MOU_IN_PROCESS: { name: string; logo?: string }[] = [
+  { name: "Enablers", logo: "/partners/enablers.png" },
+  { name: "Minhaj University", logo: "/partners/minhaj-university.png" },
+];
 
 export const PRESS_PHOTOS: { src: string; caption: string }[] = [
   { src: "/media/IMG-20261105-WA0044.jpg", caption: "Muslim World — newspaper clipping" },
