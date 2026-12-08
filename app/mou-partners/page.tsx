@@ -13,16 +13,18 @@ function initials(name: string) {
 function PartnerLogo({ name, logo }: { name: string; logo?: string }) {
   if (logo) {
     return (
-      <span className="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-neutral-200 bg-white p-1.5">
+      <div className="flex h-[7.5rem] items-center justify-center overflow-hidden rounded-2xl border border-neutral-100 bg-white px-4 py-3">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={logo} alt={`${name} logo`} className="max-h-full max-w-full object-contain" />
-      </span>
+      </div>
     );
   }
   return (
-    <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-calm text-lg font-bold text-white">
-      {initials(name)}
-    </span>
+    <div className="flex h-[7.5rem] items-center justify-center rounded-2xl border border-neutral-100 bg-white px-4 py-3">
+      <span className="flex h-24 w-24 items-center justify-center rounded-2xl bg-calm text-3xl font-bold text-white">
+        {initials(name)}
+      </span>
+    </div>
   );
 }
 
@@ -63,10 +65,10 @@ export default function MouPartnersPage() {
           {MOU_PARTNERS.map((p) => (
             <div
               key={p.name}
-              className="flex items-center gap-4 rounded-[2rem] border border-neutral-200 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:border-calm hover:shadow-md"
+              className="flex flex-col rounded-[2rem] border border-neutral-200 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:border-calm hover:shadow-md"
             >
               <PartnerLogo name={p.name} logo={p.logo} />
-              <div className="min-w-0">
+              <div className="mt-4 px-1 pb-1 text-center">
                 <p className="font-bold leading-snug text-neutral-900">{p.name}</p>
                 <p className="mt-0.5 text-sm text-neutral-500">MoU partner</p>
               </div>
@@ -79,10 +81,10 @@ export default function MouPartnersPage() {
           {MOU_IN_PROCESS.map((p) => (
             <div
               key={p.name}
-              className="flex items-center gap-4 rounded-[2rem] border border-dashed border-neutral-300 bg-neutral-50 p-4"
+              className="flex flex-col rounded-[2rem] border border-dashed border-neutral-300 bg-neutral-50 p-4"
             >
               <PartnerLogo name={p.name} logo={p.logo} />
-              <div className="min-w-0">
+              <div className="mt-4 px-1 pb-1 text-center">
                 <p className="font-bold leading-snug text-neutral-900">{p.name}</p>
                 <p className="mt-0.5 text-sm text-neutral-500">MoU in process</p>
               </div>
