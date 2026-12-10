@@ -84,9 +84,9 @@ export const PROGRAMS: Program[] = [
       { src: "/media/self-defense-training-still.jpg", caption: "Self-defense training — group practice (still from a real training video)" },
     ],
     videos: [
-      { src: "/videos/VID-20261114-WA0023.mp4", caption: "Group practice session" },
-      { src: "/videos/VID-20261114-WA0024.mp4", caption: "Pad work — practicing strikes" },
-      { src: "/videos/VID-20261114-WA0026.mp4", caption: "Indoor self-defense training" },
+      { src: "https://FitnessStudio.b-cdn.net/videos/VID-20261114-WA0023.mp4", caption: "Group practice session" },
+      { src: "https://FitnessStudio.b-cdn.net/videos/VID-20261114-WA0024.mp4", caption: "Pad work — practicing strikes" },
+      { src: "https://FitnessStudio.b-cdn.net/videos/VID-20261114-WA0026.mp4", caption: "Indoor self-defense training" },
     ],
   },
   {
@@ -211,7 +211,7 @@ export const PRODUCTS: Product[] = [
     blurb: "Herbal tea blend from Fitness Studio.",
     media: {
       videos: [
-        { src: "/videos/VID-20261205-WA0001.mp4", caption: "Future Fest expo — Fitness Studio stall (Powder & Tea)" },
+        { src: "https://FitnessStudio.b-cdn.net/videos/VID-20261205-WA0001.mp4", caption: "Future Fest expo — Fitness Studio stall (Powder & Tea)" },
       ],
     },
   },
@@ -230,9 +230,9 @@ export const PRODUCTS: Product[] = [
         { src: "/media/IMG-20261128-WA0026.jpg", caption: "Future Fest expo — holding the Herbal Powder" },
       ],
       videos: [
-        { src: "/videos/VID-20261128-WA0032.mp4", caption: "Future Fest expo — customer testimonial" },
-        { src: "/videos/VID-20261128-WA0036.mp4", caption: "Future Fest expo — customer testimonial" },
-        { src: "/videos/VID-20261205-WA0001.mp4", caption: "Future Fest expo — Fitness Studio stall (Powder & Tea)" },
+        { src: "https://FitnessStudio.b-cdn.net/videos/VID-20261128-WA0032.mp4", caption: "Future Fest expo — customer testimonial" },
+        { src: "https://FitnessStudio.b-cdn.net/videos/VID-20261128-WA0036.mp4", caption: "Future Fest expo — customer testimonial" },
+        { src: "https://FitnessStudio.b-cdn.net/videos/VID-20261205-WA0001.mp4", caption: "Future Fest expo — Fitness Studio stall (Powder & Tea)" },
       ],
     },
   },
@@ -295,10 +295,10 @@ export const STATS = [
    expo (WhatsApp export, 27–28 Nov 2026). Shown under the text testimonials
    on the homepage. Audio content was not transcribed; captions stay generic. */
 export const VIDEO_TESTIMONIALS: { src: string; caption: string }[] = [
-  { src: "/videos/VID-20261128-WA0028.mp4", caption: "Future Fest expo — customer testimonial" },
-  { src: "/videos/VID-20261128-WA0029.mp4", caption: "Future Fest expo — customer testimonial" },
-  { src: "/videos/VID-20261128-WA0033.mp4", caption: "Future Fest expo — customer testimonial" },
-  { src: "/videos/VID-20261128-WA0037.mp4", caption: "Future Fest expo — customer testimonial" },
+  { src: "https://FitnessStudio.b-cdn.net/videos/VID-20261128-WA0028.mp4", caption: "Future Fest expo — customer testimonial" },
+  { src: "https://FitnessStudio.b-cdn.net/videos/VID-20261128-WA0029.mp4", caption: "Future Fest expo — customer testimonial" },
+  { src: "https://FitnessStudio.b-cdn.net/videos/VID-20261128-WA0033.mp4", caption: "Future Fest expo — customer testimonial" },
+  { src: "https://FitnessStudio.b-cdn.net/videos/VID-20261128-WA0037.mp4", caption: "Future Fest expo — customer testimonial" },
 ];
 
 export const AWARD_PHOTOS: { src: string; caption: string }[] = [
@@ -433,13 +433,13 @@ export const TIKTOK_LINKS = [
 ];
 
 export const TV_INTERVIEW_VIDEO = {
-  src: "/videos/VID-20261105-WA0056.mp4",
+  src: "https://FitnessStudio.b-cdn.net/videos/VID-20261105-WA0056.mp4",
   caption: "TV interview — women's safety (4 min 48 sec)",
 };
 
 export const TRAINING_VIDEOS: { src: string; caption: string }[] = [
-  { src: "/videos/VID-20261114-WA0023.mp4", caption: "Self-defense group practice" },
-  { src: "/videos/VID-20261114-WA0024.mp4", caption: "Pad work — practicing strikes" },
-  { src: "/videos/VID-20261114-WA0026.mp4", caption: "Indoor self-defense training" },
-  { src: "/videos/VID-20261114-WA0020.mp4", caption: "Yoga class" },
+  { src: "https://FitnessStudio.b-cdn.net/videos/VID-20261114-WA0023.mp4", caption: "Self-defense group practice" },
+  { src: "https://FitnessStudio.b-cdn.net/videos/VID-20261114-WA0024.mp4", caption: "Pad work — practicing strikes" },
+  { src: "https://FitnessStudio.b-cdn.net/videos/VID-20261114-WA0026.mp4", caption: "Indoor self-defense training" },
+  { src: "https://FitnessStudio.b-cdn.net/videos/VID-20261114-WA0020.mp4", caption: "Yoga class" },
 ];
