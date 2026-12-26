@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { COURSE_DURATION, PROGRAMS, getProgram } from "@/lib/data";
 import { PriceBlock } from "@/components/PriceBlock";
 import EnrollRequest from "@/components/EnrollRequest";
+import { BlogCard } from "@/components/BlogCards";
+import { BLOG_POSTS } from "@/lib/blog";
 
 // Prices are geo-aware (cookie-driven), so render per request, not static.
 export const dynamic = "force-dynamic";
@@ -18,6 +20,8 @@ export default async function ProgramDetailPage({
   if (!program) notFound();
 
   const others = PROGRAMS.filter((p) => p.slug !== slug);
+  const relatedBlogs = BLOG_POSTS.filter((b) => b.courseHref === `/programs/${slug}`);
+  const blogCards = relatedBlogs.length ? relatedBlogs : BLOG_POSTS.slice(0, 3);
 
   return (
     <div>
@@ -118,6 +122,14 @@ export default async function ProgramDetailPage({
             </div>
           </div>
         </aside>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-4 py-14">
+        <p className="kicker">Fitness Studio Blog</p>
+        <h2 className="mt-2 text-3xl font-bold text-neutral-900">Related guides</h2>
+        <div className="mt-8 grid gap-6 md:grid-cols-3">
+          {blogCards.map((post) => <BlogCard key={post.slug} post={post} />)}
+        </div>
       </section>
 
       {/* Other programs */}
