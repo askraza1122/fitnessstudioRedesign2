@@ -68,6 +68,7 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5 text-sm font-medium">
               <li><Link href="/about" className="hover:text-red-700">About Ayeesha</Link></li>
               <li><Link href="/programs" className="hover:text-red-700">Training Programs</Link></li>
+              <li><Link href="/blog" className="hover:text-red-700">Blog Guides</Link></li>
               <li><Link href="/shop" className="hover:text-red-700">Shop</Link></li>
               <li><Link href="/achievements" className="hover:text-red-700">Achievements</Link></li>
               <li><Link href="/mou-partners" className="hover:text-red-700">MoU Partners</Link></li>
