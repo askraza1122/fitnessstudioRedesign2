@@ -1,16 +1,23 @@
 import Link from "next/link";
+import Image from "next/image";
 import { BLOG_POSTS, type BlogPost } from "@/lib/blog";
 
 export function BlogCard({ post }: { post: BlogPost }) {
   return (
-    <article className="flex h-full flex-col rounded-2xl border border-neutral-200 bg-white p-6 shadow-sm">
-      <p className="text-xs font-bold uppercase tracking-widest text-red-700">{post.course}</p>
-      <h3 className="mt-3 text-lg font-bold leading-snug text-neutral-900">
-        <Link href={`/blog/${post.slug}`} className="hover:text-red-700">{post.title}</Link>
-      </h3>
-      <p className="mt-3 flex-1 text-sm leading-relaxed text-neutral-600">{post.description}</p>
-      <p className="mt-4 text-xs font-medium text-neutral-500">{post.date} · {post.readingMinutes} min read · Miss Ayeesha Muzammil</p>
-      <Link href={`/blog/${post.slug}`} className="mt-4 text-sm font-bold text-red-700 hover:text-red-800">Read the guide →</Link>
+    <article className="flex h-full flex-col overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-sm">
+      <Link href={`/blog/${post.slug}`} className="relative block aspect-[16/10] w-full overflow-hidden">
+        <Image src={post.image} alt={post.imageAlt} fill className="object-cover" sizes="(max-width: 768px) 100vw, 33vw" />
+        <span className="absolute left-3 top-3 rounded-full bg-red-700 px-3 py-1 text-xs font-bold uppercase tracking-wide text-white">{post.whatsappKeyword}</span>
+      </Link>
+      <div className="flex flex-1 flex-col p-6">
+        <p className="text-xs font-bold uppercase tracking-widest text-red-700">{post.course}</p>
+        <h3 className="mt-3 text-lg font-bold leading-snug text-neutral-900">
+          <Link href={`/blog/${post.slug}`} className="hover:text-red-700">{post.title}</Link>
+        </h3>
+        <p className="mt-3 flex-1 text-sm leading-relaxed text-neutral-600">{post.description}</p>
+        <p className="mt-4 text-xs font-medium text-neutral-500">{post.readingMinutes} min read · Miss Ayeesha Muzammil · WhatsApp keyword: {post.whatsappKeyword}</p>
+        <Link href={`/blog/${post.slug}`} className="mt-4 text-sm font-bold text-red-700 hover:text-red-800">Read the guide →</Link>
+      </div>
     </article>
   );
 }
