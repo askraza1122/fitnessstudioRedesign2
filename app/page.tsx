@@ -15,6 +15,7 @@ import {
 } from "@/lib/data";
 import AddToCartButton from "@/components/AddToCartButton";
 import ProgramCard from "@/components/ProgramCard";
+import LatestBlogCards from "@/components/BlogCards";
 
 const MARQUEE_WORDS = [
   "STRONG",
@@ -295,6 +296,8 @@ export default function HomePage() {
       </section>
 
       {/* Pricing — featured middle card in red */}
+      <LatestBlogCards />
+
       <section id="pricing" className="border-y border-neutral-200 bg-neutral-50 py-16 md:py-24">
         <div className="mx-auto max-w-7xl px-4">
           <p className="inline-block rounded-full bg-calm px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-white">
