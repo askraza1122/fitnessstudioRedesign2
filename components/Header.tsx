@@ -11,6 +11,7 @@ import type { Region } from "@/lib/geo";
 const NAV = [
   { href: "/", label: "Home" },
   { href: "/programs", label: "Programs" },
+  { href: "/blog", label: "Blog" },
   { href: "/shop", label: "Shop" },
   { href: "/achievements", label: "Achievements" },
   { href: "/mou-partners", label: "MoU Partners" },
