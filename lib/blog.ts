@@ -7,7 +7,7 @@ export type BlogPost = {
   selfCheck: string[]; selfCheckResult: string; pullQuote: string;
   routine: { time: string; action: string }[]; sharePrompt: string;
   sections: BlogSection[]; checklist: string[]; faqs: { q: string; a: string }[];
-  disclaimer?: string; urduLine: string;
+  disclaimer?: string; whatsappLine: string;
 };
 
 export const BLOG_POSTS: BlogPost[] = [
@@ -29,7 +29,7 @@ export const BLOG_POSTS: BlogPost[] = [
     { time: "Morning", action: "Wake at a fixed time, note period dates in a diary or phone" },
     { time: "Breakfast", action: "Protein with breakfast, not only tea and biscuits" },
     { time: "After lunch", action: "10 to 15 minutes indoor walk" },
-    { time: "Evening", action: "Light home exercise or movement breaks, planned meetha only" },
+    { time: "Evening", action: "Light home exercise or movement breaks, planned sweets only" },
     { time: "Night", action: "Dinner 2 to 3 hours before sleep, screens off before bed" },
   ],
   sharePrompt: "Know a sister in Saudi Arabia or UAE worried about irregular periods with PCOS? Send her this guide on WhatsApp so she can start with calm, steady habits.",
@@ -44,8 +44,8 @@ export const BLOG_POSTS: BlogPost[] = [
     ]},
     { heading: "Habits that support your routine, day by day", paragraphs: [
       "First, note your period dates every month in a diary or phone, with how you felt: sleep, pain, tiredness and cravings. This record helps you, and it helps your doctor understand your pattern clearly.",
-      "Eat 3 regular meals instead of skipping and then eating heavy at night. Add protein at breakfast, salad or vegetables with lunch and dinner, and keep roti or rice measured. Walk indoors for 10 to 15 minutes after your main meal, and keep a fixed sleep time, even on weekends.",
-    ], list: ["Note period dates and symptoms every month", "3 regular meals, protein at breakfast", "10 to 15 minutes indoor walk after 1 main meal", "Fixed sleep time, screens off 30 minutes before bed", "Sweet drinks and meetha on planned days only"]},
+      "Eat 3 regular meals instead of skipping and then eating heavy at night. Add protein at breakfast, salad or vegetables with lunch and dinner, and keep flatbread or rice measured. Walk indoors for 10 to 15 minutes after your main meal, and keep a fixed sleep time, even on weekends.",
+    ], list: ["Note period dates and symptoms every month", "3 regular meals, protein at breakfast", "10 to 15 minutes indoor walk after 1 main meal", "Fixed sleep time, screens off 30 minutes before bed", "Sweet drinks and sweets on planned days only"]},
     { heading: "When should you see a doctor without waiting?", paragraphs: [
       "Please see your doctor promptly if your period has stopped for 3 months or more, bleeding is very heavy, pain is severe, or you are planning pregnancy. Also follow your doctor if you are already taking medicine for PCOS. Exercise and food habits support your lifestyle; they do not replace medical care, and no honest guide promises a cure.",
       "Bring your date diary to the appointment. Clear notes about dates, sleep and symptoms make the visit more useful for you and your doctor.",
@@ -62,7 +62,7 @@ export const BLOG_POSTS: BlogPost[] = [
     { q: "What is the course fee and duration?", a: "4 weeks, 200 SAR in Saudi Arabia and 200 AED in the UAE." },
   ],
   disclaimer: "Doctor disclaimer: This article is general guidance for daily habits. It does not diagnose or treat PCOS or irregular periods. Please follow your own doctor for diagnosis, tests and medicine, and see a doctor promptly if your period stops for 3 months or more, bleeding is very heavy, or pain is severe.",
-  urduLine: "PCOS course ki details ke liye WhatsApp par PCOS likh kar bhejein: +92 324 4696424",
+  whatsappLine: "Message PCOS on WhatsApp for course details: +92 324 4696424",
 },
 {
   slug: "pcos-weight-stuck-home-routine-gulf-women",
@@ -81,7 +81,7 @@ export const BLOG_POSTS: BlogPost[] = [
   routine: [
     { time: "Morning", action: "Wake at a fixed time, water first, breakfast with protein" },
     { time: "After lunch", action: "10 to 15 minutes indoor walk" },
-    { time: "Evening", action: "Light home exercise or movement breaks, planned meetha only" },
+    { time: "Evening", action: "Light home exercise or movement breaks, planned sweets only" },
     { time: "Dinner", action: "2 to 3 hours before sleep, salad and vegetables first" },
     { time: "Night", action: "Screens off 30 minutes before bed, fixed sleep time" },
   ],
@@ -96,7 +96,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Miss Ayeesha Muzammil guides women in Urdu, so every step is explained in simple words. The aim of the first weeks is a steady routine you can actually follow at home, with children and family around you.",
     ]},
     { heading: "A simple day routine you can repeat", paragraphs: [
-      "Keep meal times close to the same time daily. Add protein and fibre at breakfast, such as eggs, daal, yoghurt or chickpeas with your usual roti or bread. At lunch and dinner, fill half the plate with salad or cooked vegetables, keep roti or rice in a measured portion, and avoid eating straight from the serving dish.",
+      "Keep meal times close to the same time daily. Add protein and fibre at breakfast, such as eggs, lentils, yoghurt or chickpeas with your usual flatbread or bread. At lunch and dinner, fill half the plate with salad or cooked vegetables, keep flatbread or rice in a measured portion, and avoid eating straight from the serving dish.",
       "Walk indoors for 10 to 15 minutes after your main meal. In Gulf heat, indoor walking, light home exercise and short movement breaks through the day are practical and safe for most women. Start light and build slowly.",
     ], list: ["Breakfast with protein, not only tea and biscuits", "10 to 15 minutes indoor walk after lunch or dinner", "Water through the day, less sweet drinks and juice", "Dinner 2 to 3 hours before sleep where possible", "Screens off 30 minutes before bed"]},
     { heading: "What should you track for 4 weeks?", paragraphs: [
@@ -115,7 +115,7 @@ export const BLOG_POSTS: BlogPost[] = [
     { q: "What is the course fee in the Gulf?", a: "200 SAR in Saudi Arabia and 200 AED in the UAE for the 4-week course." },
   ],
   disclaimer: "Doctor disclaimer: This article is general guidance for daily habits. It does not diagnose or treat PCOS. Please follow your own doctor for diagnosis, tests and medicine.",
-  urduLine: "PCOS course ki details ke liye WhatsApp par PCOS likh kar bhejein: +92 324 4696424",
+  whatsappLine: "Message PCOS on WhatsApp for course details: +92 324 4696424",
 },
 {
   slug: "weight-loss-at-home-pakistani-women-gulf",
@@ -128,15 +128,15 @@ export const BLOG_POSTS: BlogPost[] = [
   image: "/training/prog-weight-loss.webp", imageAlt: "Weight Loss Management program at Fitness Studio",
   hookQuestion: "Started a diet on Monday, broke it by Friday, and blamed yourself again?",
   hookAnswer: "The diet failed you, not the other way. A routine that fits your real Gulf day lasts longer than any crash plan.",
-  selfCheck: ["I skip breakfast, then eat heavy at night", "Sweet tea or meetha happens many times a day", "I sit most of the day and rarely walk", "Dinner is late and sleep is even later", "Every diet I start stops within 2 weeks"],
+  selfCheck: ["I skip breakfast, then eat heavy at night", "Sweet tea or sweets happen many times a day", "I sit most of the day and rarely walk", "Dinner is late and sleep is even later", "Every diet I start stops within 2 weeks"],
   selfCheckResult: "Ticked 3 or more? You do not need a harder diet. You need regular meals, indoor movement and sleep, in that order.",
   pullQuote: "You do not need to stop your home food. You need portions, timing and consistency.",
   routine: [
     { time: "Morning", action: "Breakfast with protein, not only tea and biscuits" },
-    { time: "After lunch", action: "10 minutes indoor walk, salad before roti and rice" },
+    { time: "After lunch", action: "10 minutes indoor walk, salad before flatbread and rice" },
     { time: "Evening", action: "Light home exercise 4 to 5 days a week" },
     { time: "After dinner", action: "10 minutes indoor walk, kitchen closed after dinner" },
-    { time: "Night", action: "Fixed sleep time, meetha only on planned days" },
+    { time: "Night", action: "Fixed sleep time, sweets only on planned days" },
   ],
   sharePrompt: "Send this guide to a friend in the Gulf who keeps restarting diets. A calm routine beats a crash diet every time.",
   intro: [
@@ -145,8 +145,8 @@ export const BLOG_POSTS: BlogPost[] = [
   ],
   sections: [
     { heading: "Start with your plate, not with skipping meals", paragraphs: [
-      "Skipping breakfast and then eating a heavy late dinner is a common pattern. Instead, eat 3 regular meals. Keep your home food, but measure roti and rice, add salad or vegetables first, and include daal, chicken, fish, eggs or yoghurt for protein so you stay full longer.",
-      "Meetha and sweet tea do not need a total ban on day one. Plan them: for example, sweet tea once a day instead of 3 times, and dessert on 2 planned days a week. Planned control lasts longer than total stopping.",
+      "Skipping breakfast and then eating a heavy late dinner is a common pattern. Instead, eat 3 regular meals. Keep your home food, but measure flatbread and rice, add salad or vegetables first, and include lentils, chicken, fish, eggs or yoghurt for protein so you stay full longer.",
+      "Sweets and sweet tea do not need a total ban on day one. Plan them: for example, sweet tea once a day instead of 3 times, and dessert on 2 planned days a week. Planned control lasts longer than total stopping.",
     ]},
     { heading: "Move indoors, in short pieces", paragraphs: [
       "Gulf heat makes outdoor walking hard for much of the year. Walk inside your home for 10 minutes after meals, use stairs if your building allows, and add light home exercise on most days. Three short walks equal one long walk, and they fit around children.",
@@ -156,17 +156,17 @@ export const BLOG_POSTS: BlogPost[] = [
       "Late sleep usually means late snacking and a heavy breakfast skipped the next morning. Fix a sleep time first, then move dinner earlier in small steps, 15 minutes at a time. Keep the kitchen closed after dinner except water or unsweetened tea.",
     ]},
     { heading: "Your first 4 weeks, step by step", paragraphs: [
-      "Week 1: fixed meal times and daily indoor walk. Week 2: measured roti and rice, salad first. Week 3: planned meetha days and earlier dinner. Week 4: review your notes and set the next target. The Fitness Studio Weight Loss Management course follows this kind of step-by-step routine for 4 weeks in Urdu. Fee is 200 SAR in Saudi Arabia and 200 AED in the UAE, with no fixed kilo promise, because honest guidance does not guarantee numbers.",
+      "Week 1: fixed meal times and daily indoor walk. Week 2: measured flatbread and rice, salad first. Week 3: planned sweet days and earlier dinner. Week 4: review your notes and set the next target. The Fitness Studio Weight Loss Management course follows this kind of step-by-step routine for 4 weeks in Urdu. Fee is 200 SAR in Saudi Arabia and 200 AED in the UAE, with no fixed kilo promise, because honest guidance does not guarantee numbers.",
     ]},
   ],
-  checklist: ["3 regular meals, no skipping then overeating", "Salad or vegetables before roti and rice", "Indoor walk after meals daily", "Meetha only on planned days", "Fixed sleep time, kitchen closed after dinner"],
+  checklist: ["3 regular meals, no skipping then overeating", "Salad or vegetables before flatbread and rice", "Indoor walk after meals daily", "Sweets only on planned days", "Fixed sleep time, kitchen closed after dinner"],
   faqs: [
-    { q: "Do I have to stop roti and rice?", a: "No. You learn portions and plate balance with your own home food." },
+    { q: "Do I have to stop flatbread and rice?", a: "No. You learn portions and plate balance with your own home food." },
     { q: "How many kilos will I lose in a month?", a: "No fixed number is promised. Your routine, sleep and consistency decide your progress." },
     { q: "I have small children. Is home exercise possible?", a: "Yes. Short indoor walks and light exercise are planned around a homemaker's day." },
     { q: "What is the fee and duration?", a: "4 weeks, 200 SAR in Saudi Arabia and 200 AED in the UAE." },
   ],
-  urduLine: "Weight Loss course ki details ke liye WhatsApp par WEIGHT likh kar bhejein: +92 324 4696424",
+  whatsappLine: "Message WEIGHT on WhatsApp for course details: +92 324 4696424",
 },
 {
   slug: "4-weeks-before-wedding-calm-health-routine-brides",
@@ -186,17 +186,17 @@ export const BLOG_POSTS: BlogPost[] = [
     { time: "Morning", action: "Regular breakfast with protein, water through the day" },
     { time: "Daytime", action: "Indoor walk 15 to 20 minutes, comfortable shoes for shopping" },
     { time: "Evening", action: "Posture practice 5 minutes: wall stand, shoulder rolls, breathing" },
-    { time: "Dinner", action: "Familiar food, not too late, planned meetha only" },
+    { time: "Dinner", action: "Familiar food, not too late, planned sweets only" },
     { time: "Night", action: "Fixed sleep time, screens off before bed" },
   ],
   sharePrompt: "Know a bride with a wedding coming up? Send her this calm 4-week guide before someone puts her on a crash diet.",
   intro: [
-    "The last 4 weeks before a wedding are full of shopping, guests, mehndi plans and family dinners. A pre marriage fitness routine for brides should calm this month, not add a crash diet on top of it. Pakistani brides in Saudi Arabia, the UAE and Pakistan all face the same pressure: look fresh, feel confident, and do not fall ill before the big day.",
+    "The last 4 weeks before a wedding are full of shopping, guests, henna ceremony plans and family dinners. A pre marriage fitness routine for brides should calm this month, not add a crash diet on top of it. Pakistani brides in Saudi Arabia, the UAE and Pakistan all face the same pressure: look fresh, feel confident, and do not fall ill before the big day.",
     "This routine, guided in Urdu by Miss Ayeesha Muzammil, focuses on regular food, posture, sleep and light home exercise. No fixed weight promise, no starving, just steady habits that help you feel better in your dress and in your photos.",
   ],
   sections: [
     { heading: "Week 1 and 2: regular meals and daily movement", paragraphs: [
-      "Eat 3 regular meals with protein, vegetables and measured roti or rice. Skipping meals before functions usually ends in heavy late eating and a tired face the next day. Drink water through the day and keep sweet drinks planned, not daily by habit.",
+      "Eat 3 regular meals with protein, vegetables and measured flatbread or rice. Skipping meals before functions usually ends in heavy late eating and a tired face the next day. Drink water through the day and keep sweet drinks planned, not daily by habit.",
       "Walk indoors 15 to 20 minutes daily and add light home exercise 4 days a week. In Gulf heat, indoor movement is enough. Keep it light enough that you can repeat it tomorrow.",
     ]},
     { heading: "Posture and confidence practice", paragraphs: [
@@ -217,7 +217,7 @@ export const BLOG_POSTS: BlogPost[] = [
     { q: "Do I need a gym?", a: "No. The routine is home based and explained in Urdu." },
     { q: "What is the fee in Saudi Arabia and UAE?", a: "200 SAR in Saudi Arabia and 200 AED in the UAE for 4 weeks." },
   ],
-  urduLine: "Pre-Marriage course ki details ke liye WhatsApp par BRIDE likh kar bhejein: +92 324 4696424",
+  whatsappLine: "Message BRIDE on WhatsApp for course details: +92 324 4696424",
 },
 ];
 
