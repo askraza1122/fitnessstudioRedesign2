@@ -124,7 +124,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <Link href={post.courseHref} className="rounded-full border border-neutral-300 px-6 py-3 text-sm font-semibold text-neutral-800 hover:border-red-700 hover:text-red-700">See the {post.course}</Link>
           <a href={waLink(post.whatsappKeyword)} target="_blank" rel="noreferrer" className="rounded-full bg-green-600 px-6 py-3 text-sm font-semibold text-white hover:bg-green-700">WhatsApp: {post.whatsappKeyword}</a>
         </div>
-        <p className="mt-5 font-semibold text-neutral-900">{post.urduLine}</p>
+        <p className="mt-5 font-semibold text-neutral-900">{post.whatsappLine}</p>
       </div>
 
       <section className="mt-14">
