@@ -28,7 +28,7 @@ export function SelfCheck({ items, result, waHref, keyword }: { items: string[];
       </p>
       {count > 0 && (
         <a href={waHref} target="_blank" rel="noreferrer" className="mt-4 inline-block rounded-full bg-green-600 px-6 py-3 text-sm font-semibold text-white hover:bg-green-700">
-          WhatsApp par {keyword} likh kar bhejein
+          Message {keyword} on WhatsApp
         </a>
       )}
     </section>
