@@ -30,6 +30,11 @@ const accentFont = Instrument_Serif({
 
 export const metadata: Metadata = {
   title: "Fitness Studio — Strong Is Your Superpower",
+  icons: {
+    icon: [{ url: "/favicon.png", type: "image/png" }],
+    shortcut: "/favicon.png",
+    apple: "/apple-icon.png",
+  },
   description:
     "Training programs in self-defense, yoga and wellness for women, led by Ayeesha Muzammil — Pakistan's first certified Para-Taekwondo instructor. Plus herbal wellness products.",
 };
@@ -52,6 +57,7 @@ export default async function RootLayout({
               <Header />
               <main className="min-h-[60vh]">{children}</main>
               <Footer />
+              <script src="https://whatsapp.mrgeekcrm.com/widget/loader.js" data-key="wc_f2312823bafd177ac3158c7ae9e2443da294" async />
             </CartProvider>
           </PricingProvider>
         </AuthSessionProvider>
