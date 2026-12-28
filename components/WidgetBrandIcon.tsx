@@ -31,6 +31,16 @@ const STYLE = [
   "@media (prefers-reduced-motion:reduce){.bubble,.bubble::before,.bubble::after{animation:none}}",
   ".head .avatar{background:#fff;border-radius:9999px;overflow:hidden}",
   ".head .avatar img{width:34px;height:34px}",
+  // Sir, 28 December 2026: widget green (#059669) replaced with brand
+  // colours. Header and buttons brand red #E10600, white text, darker
+  // red hover, sage #245C3D focus ring on form fields.
+  ".head{background:#E10600;color:#fff}",
+  ".prechat button,.foot button{background:#E10600;color:#fff}",
+  ".prechat button:hover,.foot button:hover{background:#B90500}",
+  ".prechat button:focus-visible,.foot button:focus-visible{outline:2px solid #245C3D;outline-offset:2px}",
+  ".row.out .msg{background:#E10600;color:#fff}",
+  ".prechat input:focus,.foot input:focus{border-color:#E10600;box-shadow:0 0 0 3px rgba(36,92,61,.18)}",
+  ".msgs,.prechat,.brand{background:#FDF7F7}",
 ].join("");
 
 export default function WidgetBrandIcon() {
