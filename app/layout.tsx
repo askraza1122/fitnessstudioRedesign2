@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import { PricingProvider } from "@/components/PricingContext";
 import { CartProvider } from "@/components/CartContext";
 import AuthSessionProvider from "@/components/SessionProvider";
+import WidgetBrandIcon from "@/components/WidgetBrandIcon";
 import { REGION_COOKIE, isRegion, type Region } from "@/lib/geo";
 
 const displayFont = Anton({
@@ -61,6 +62,7 @@ export default async function RootLayout({
               <main className="min-h-[60vh]">{children}</main>
               <Footer />
               <script src="https://whatsapp.mrgeekcrm.com/widget/loader.js" data-key="wc_f2312823bafd177ac3158c7ae9e2443da294" async />
+              <WidgetBrandIcon />
             </CartProvider>
           </PricingProvider>
         </AuthSessionProvider>
