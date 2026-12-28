@@ -12,6 +12,59 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  slug: "pcos-irregular-periods-lifestyle-habits-gulf-women",
+  title: "Irregular Periods and PCOS: What Lifestyle Habits Can Support",
+  metaTitle: "Irregular Periods and PCOS: Lifestyle Habits That Support",
+  description: "PCOS irregular periods lifestyle guide for Pakistani women in Saudi Arabia and UAE: sleep, food timing, indoor movement and tracking habits that support your routine.",
+  keyword: "pcos irregular periods lifestyle",
+  course: "PCOS / PCOD Program", courseHref: "/programs/pcos-pcod", whatsappKeyword: "PCOS",
+  date: "2026-12-28", readingMinutes: 6,
+  image: "/training/prog-pcos.webp", imageAlt: "PCOS program at Fitness Studio for women with irregular periods",
+  hookQuestion: "Period late again, and you are checking the calendar with worry every morning?",
+  hookAnswer: "Irregular periods with PCOS are common, and worry is understandable. A steady daily routine supports your body, while your doctor guides diagnosis and treatment.",
+  selfCheck: ["My period often comes late, or sometimes skips a month", "Sleep is late and mornings feel heavy", "I skip meals, then eat heavy at night", "Sweet cravings and tiredness come together", "I do not note my period dates anywhere"],
+  selfCheckResult: "Ticked 3 or more? Start with tracking, sleep timing and regular meals. These habits support your routine, and your doctor remains your guide for treatment.",
+  pullQuote: "Track your dates, fix your sleep, eat on time. Small steady habits support your body better than worry alone.",
+  routine: [
+    { time: "Morning", action: "Wake at a fixed time, note period dates in a diary or phone" },
+    { time: "Breakfast", action: "Protein with breakfast, not only tea and biscuits" },
+    { time: "After lunch", action: "10 to 15 minutes indoor walk" },
+    { time: "Evening", action: "Light home exercise or movement breaks, planned meetha only" },
+    { time: "Night", action: "Dinner 2 to 3 hours before sleep, screens off before bed" },
+  ],
+  sharePrompt: "Know a sister in Saudi Arabia or UAE worried about irregular periods with PCOS? Send her this guide on WhatsApp so she can start with calm, steady habits.",
+  intro: [
+    "When periods are irregular, many women with PCOS feel worried and confused. If you are a Pakistani woman living in Saudi Arabia or the UAE, late family dinners, Gulf heat and long hours indoors can make sleep and meal timing even harder to keep steady.",
+    "This pcos irregular periods lifestyle guide explains which daily habits can support your routine: tracking your dates, regular meals, indoor movement and sleep timing. It is guidance for habits only. It does not promise that periods will become regular, and it never replaces your doctor.",
+  ],
+  sections: [
+    { heading: "Why can periods be irregular with PCOS?", paragraphs: [
+      "PCOS can affect hormones and ovulation, so periods may come late, come early, or sometimes skip. Stress, poor sleep, skipped meals and very late dinners can add tiredness and cravings on top, which makes the whole month feel harder.",
+      "Miss Ayeesha Muzammil guides women in Urdu, in simple words, so you understand what is in your control: your daily routine. Diagnosis, tests and medicine stay with your doctor, always.",
+    ]},
+    { heading: "Habits that support your routine, day by day", paragraphs: [
+      "First, note your period dates every month in a diary or phone, with how you felt: sleep, pain, tiredness and cravings. This record helps you, and it helps your doctor understand your pattern clearly.",
+      "Eat 3 regular meals instead of skipping and then eating heavy at night. Add protein at breakfast, salad or vegetables with lunch and dinner, and keep roti or rice measured. Walk indoors for 10 to 15 minutes after your main meal, and keep a fixed sleep time, even on weekends.",
+    ], list: ["Note period dates and symptoms every month", "3 regular meals, protein at breakfast", "10 to 15 minutes indoor walk after 1 main meal", "Fixed sleep time, screens off 30 minutes before bed", "Sweet drinks and meetha on planned days only"]},
+    { heading: "When should you see a doctor without waiting?", paragraphs: [
+      "Please see your doctor promptly if your period has stopped for 3 months or more, bleeding is very heavy, pain is severe, or you are planning pregnancy. Also follow your doctor if you are already taking medicine for PCOS. Exercise and food habits support your lifestyle; they do not replace medical care, and no honest guide promises a cure.",
+      "Bring your date diary to the appointment. Clear notes about dates, sleep and symptoms make the visit more useful for you and your doctor.",
+    ]},
+    { heading: "How the 4-week PCOS course supports you", paragraphs: [
+      "The Fitness Studio PCOS / PCOD Program runs for 4 weeks in Urdu, made for women at home in Saudi Arabia and the UAE. You build the routine step by step: meal timing, indoor movement, sleep and tracking. The course fee is 200 SAR in Saudi Arabia and 200 AED in the UAE. You create your own account, and our team confirms payment and batch details with you on WhatsApp.",
+    ]},
+  ],
+  checklist: ["Period dates noted every month", "Fixed wake and sleep time", "3 regular meals, protein at breakfast", "Indoor walk after 1 main meal daily", "Doctor visit planned if period stops 3 months or pain is severe"],
+  faqs: [
+    { q: "Will these habits make my periods regular?", a: "No such promise can be made. These habits support your daily routine and health; your doctor guides diagnosis and treatment for irregular periods." },
+    { q: "Can lifestyle habits cure PCOS?", a: "No. This is lifestyle guidance only. Diagnosis and treatment are your doctor's work." },
+    { q: "I cannot go outside in Gulf heat. Can I still follow this?", a: "Yes. The routine is home based, with indoor walking and light home exercise, explained in Urdu." },
+    { q: "What is the course fee and duration?", a: "4 weeks, 200 SAR in Saudi Arabia and 200 AED in the UAE." },
+  ],
+  disclaimer: "Doctor disclaimer: This article is general guidance for daily habits. It does not diagnose or treat PCOS or irregular periods. Please follow your own doctor for diagnosis, tests and medicine, and see a doctor promptly if your period stops for 3 months or more, bleeding is very heavy, or pain is severe.",
+  urduLine: "PCOS course ki details ke liye WhatsApp par PCOS likh kar bhejein: +92 324 4696424",
+},
+{
   slug: "pcos-weight-stuck-home-routine-gulf-women",
   title: "PCOS and Weight Stuck: A Gentle Home Routine for Women in Saudi Arabia and UAE",
   metaTitle: "PCOS Weight Stuck? Gentle Home Routine for Gulf Women",
