@@ -12,6 +12,59 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  slug: "indoor-exercise-gulf-heat-15-minutes-home",
+  title: "Indoor Exercise in Gulf Heat: 15 Minutes at Home, No Equipment",
+  metaTitle: "Indoor Exercise in Gulf Heat: 15 Minutes at Home",
+  description: "Indoor exercise at home with no equipment for women in Saudi Arabia and UAE: a simple 15-minute routine for Gulf heat, with warm-up, safety tips and a weekly plan.",
+  keyword: "indoor exercise at home no equipment women",
+  course: "Weight Loss Management", courseHref: "/programs/weight-loss-management", whatsappKeyword: "WEIGHT",
+  date: "2026-12-30", readingMinutes: 6,
+  image: "/training/prog-weight-loss.webp", imageAlt: "Weight Loss Management program at Fitness Studio, indoor exercise at home for women",
+  hookQuestion: "Outside it is too hot to walk, so the whole day passes sitting. Does that sound like your Gulf summer?",
+  hookAnswer: "Heat is a real reason, not an excuse. Fifteen minutes of indoor exercise at home, with no equipment, is a calm place to start.",
+  selfCheck: ["Heat stops my outdoor walk most days", "I sit for long hours with children or work", "I have no exercise equipment at home", "Evenings feel too tired for a long workout", "I keep waiting for cooler weather to start"],
+  selfCheckResult: "Ticked 3 or more? Start with 15 indoor minutes today, in 1 piece or split into 3 short pieces. Small and daily beats long and rare.",
+  pullQuote: "Do not wait for the weather. Fifteen indoor minutes today are better than a perfect plan next month.",
+  routine: [
+    { time: "Minutes 0 to 3", action: "Warm up: march in place, shoulder rolls, gentle side steps" },
+    { time: "Minutes 3 to 6", action: "Chair sit-to-stand, slow and controlled, 8 to 10 times" },
+    { time: "Minutes 6 to 9", action: "Wall push-ups and standing knee lifts, alternating" },
+    { time: "Minutes 9 to 12", action: "Indoor walk around the home at a comfortable pace" },
+    { time: "Minutes 12 to 15", action: "Cool down: slow breathing, neck and calf stretches" },
+  ],
+  sharePrompt: "Know a sister in Saudi Arabia or UAE who stopped walking because of the heat? Send her this guide on WhatsApp so she can start indoors today.",
+  intro: [
+    "In Saudi Arabia and the UAE, summer heat can make outdoor walking unsafe or simply impossible for much of the day. Many Pakistani women at home then move very little, even though they want to stay active.",
+    "This indoor exercise at home, no equipment guide for women gives you a simple 15-minute routine you can do in a living room or bedroom. No machines, no jumping, and no fixed weight-loss promise. Just steady movement that fits a real Gulf day.",
+  ],
+  sections: [
+    { heading: "Why 15 indoor minutes work in Gulf heat", paragraphs: [
+      "Short sessions are easier to repeat. You do not need to change clothes, travel anywhere, or wait for sunset. Fifteen minutes after lunch or before dinner can become a fixed habit, and habits are what support weight management over time.",
+      "Miss Ayeesha Muzammil guides women in Urdu, in simple words, with home-based movement for exactly this situation: heat outside, family inside, and very little free time.",
+    ]},
+    { heading: "The 15-minute routine, step by step", paragraphs: [
+      "Warm up first for 3 minutes: march in place, roll your shoulders, and take gentle side steps. Then do chair sit-to-stand slowly, 8 to 10 times, holding a chair or wall for balance if needed.",
+      "Next, wall push-ups and standing knee lifts for 3 minutes, alternating at a comfortable pace. Walk indoors for 3 minutes, then cool down with slow breathing and gentle stretches. Keep water nearby, use a cool room, and stop if you feel dizzy, sharp pain, or chest discomfort.",
+    ], list: ["3 minutes warm-up: march in place and shoulder rolls", "3 minutes chair sit-to-stand, slow and controlled", "3 minutes wall push-ups and standing knee lifts", "3 minutes indoor walk at a comfortable pace", "3 minutes cool down with breathing and stretches"]},
+    { heading: "How to build up safely, week by week", paragraphs: [
+      "In week 1, do 15 minutes on 4 to 5 days. If your body feels fine, add 5 minutes in week 2, or add a second short indoor walk after a meal. Mild muscle tiredness is normal; sharp pain is not, so slow down and rest when needed.",
+      "Please check with your doctor before starting or increasing exercise if you have PCOS, diabetes, blood pressure concerns, joint pain, or any medical condition. If you are pregnant, exercise only with your doctor's permission, and do not start if your doctor has advised rest. This guidance supports your routine; it does not diagnose or treat any condition, and it promises no cure and no fixed number of kilos.",
+    ]},
+    { heading: "How the 4-week Weight Loss course supports you", paragraphs: [
+      "The Fitness Studio Weight Loss Management course runs for 4 weeks in Urdu, made for women at home in Saudi Arabia and the UAE. You build the routine step by step: meal timing, indoor movement, sleep and weekly tracking. The course fee is 200 SAR in Saudi Arabia and 200 AED in the UAE. You create your own account, and our team confirms payment and batch details with you on WhatsApp.",
+    ]},
+  ],
+  checklist: ["15 indoor minutes done, 4 to 5 days this week", "Warm-up and cool down included every time", "Water kept nearby, cool room chosen", "Indoor walk after 1 main meal on most days", "Doctor consulted if pregnant, in pain, or managing a medical condition"],
+  faqs: [
+    { q: "Can 15 minutes a day really help?", a: "It is a starting habit, not a guarantee. Repeated daily movement supports your routine far better than waiting for perfect weather or a long free hour." },
+    { q: "Do I need any equipment?", a: "No. A chair, a wall and a little floor space are enough for this routine." },
+    { q: "I have PCOS or joint pain. Can I do this?", a: "Please check with your doctor first. This is general guidance, not diagnosis or treatment, and your doctor guides your medical care." },
+    { q: "What is the course fee and duration?", a: "4 weeks, 200 SAR in Saudi Arabia and 200 AED in the UAE." },
+  ],
+  disclaimer: "Doctor disclaimer: This article is general guidance for daily movement. It does not diagnose or treat PCOS or any other condition. Please follow your own doctor for diagnosis and treatment, check with your doctor before increasing exercise if you have a medical condition or joint pain, and if you are pregnant, exercise only with your doctor's permission.",
+  urduLine: "Message WEIGHT on WhatsApp for course details: +92 324 4696424",
+},
+{
   slug: "pcos-irregular-periods-lifestyle-habits-gulf-women",
   title: "Irregular Periods and PCOS: What Lifestyle Habits Can Support",
   metaTitle: "Irregular Periods and PCOS: Lifestyle Habits That Support",
