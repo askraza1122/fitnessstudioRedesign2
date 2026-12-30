@@ -62,7 +62,6 @@ export const BLOG_POSTS: BlogPost[] = [
     { q: "What is the course fee and duration?", a: "4 weeks, 200 SAR in Saudi Arabia and 200 AED in the UAE." },
   ],
   disclaimer: "Doctor disclaimer: This article is general guidance for daily movement. It does not diagnose or treat PCOS or any other condition. Please follow your own doctor for diagnosis and treatment, check with your doctor before increasing exercise if you have a medical condition or joint pain, and if you are pregnant, exercise only with your doctor's permission.",
-  urduLine: "Message WEIGHT on WhatsApp for course details: +92 324 4696424",
 },
 {
   slug: "pcos-irregular-periods-lifestyle-habits-gulf-women",
