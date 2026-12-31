@@ -172,10 +172,11 @@ export default function HomePage() {
               ))}
             </div>
           </div>
-          <div className="animate-fade-up relative md:col-span-5 [animation-delay:150ms]">
+          <div className="animate-fade-up md:col-span-5 [animation-delay:150ms]">
+            <div className="relative">
             <div
               aria-hidden
-              className="absolute inset-0 rotate-3 rounded-[2.5rem] bg-red-700"
+              className="absolute inset-0 rotate-2 rounded-[2.5rem] bg-red-700"
             />
             <div className="relative overflow-hidden rounded-[2.5rem] shadow-2xl shadow-neutral-900/20">
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -201,7 +202,8 @@ export default function HomePage() {
                 Every course
               </p>
             </div>
-            <p className="mt-6 text-center text-sm text-neutral-500">
+            </div>
+            <p className="relative mt-6 text-center text-sm text-neutral-500">
               Ayeesha Muzammil — Founder &amp; CEO, Fitness Studio
             </p>
           </div>

@@ -116,7 +116,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="bg-red-700 py-4 text-center text-sm font-medium text-white">
+      <div className="bg-red-700 px-4 pb-28 pt-4 text-center text-sm font-medium text-white md:py-4">
         © {new Date().getFullYear()} Fitness Studio Co., Lahore · Women-only ·
         All rights reserved.
       </div>

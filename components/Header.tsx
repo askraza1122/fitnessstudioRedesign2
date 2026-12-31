@@ -35,10 +35,10 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-neutral-200 bg-white/95 backdrop-blur">
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-3 py-2 sm:gap-3 sm:px-4 sm:py-3">
         <Link href="/" className="flex shrink-0 items-center gap-2">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo.png" alt="Fitness Studio" className="h-20 w-auto md:h-28" />
+          <img src="/logo.png" alt="Fitness Studio" className="h-14 w-auto sm:h-16 md:h-20 lg:h-28" />
         </Link>
 
         <nav className="hidden items-center gap-5 lg:flex">
@@ -57,9 +57,9 @@ export default function Header() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           <div
-            className="flex items-center rounded-full border border-neutral-300 p-0.5"
+            className="hidden items-center rounded-full border border-neutral-300 p-0.5 md:flex"
             title="Choose your currency"
           >
             {REGIONS.map((r) => (
@@ -79,7 +79,7 @@ export default function Header() {
 
           <Link
             href="/cart"
-            className="relative rounded-full border border-neutral-300 px-3 py-1.5 text-sm font-medium text-neutral-700 hover:border-red-700 hover:text-red-700"
+            className="relative shrink-0 rounded-full border border-neutral-300 px-2.5 py-1.5 text-sm font-medium text-neutral-700 hover:border-red-700 hover:text-red-700 sm:px-3"
           >
             Cart
             {count > 0 && (
@@ -107,7 +107,7 @@ export default function Header() {
               )}
               <button
                 onClick={() => signOut({ callbackUrl: "/" })}
-                className="rounded-full border border-neutral-300 px-3 py-1.5 text-sm font-medium text-neutral-700 hover:border-red-700 hover:text-red-700"
+                className="hidden shrink-0 rounded-full border border-neutral-300 px-3 py-1.5 text-sm font-medium text-neutral-700 hover:border-red-700 hover:text-red-700 min-[480px]:block"
               >
                 Log out
               </button>
@@ -115,7 +115,7 @@ export default function Header() {
           ) : (
             <Link
               href="/login"
-              className="rounded-full border border-neutral-300 px-3 py-1.5 text-sm font-medium text-neutral-700 hover:border-red-700 hover:text-red-700"
+              className="hidden shrink-0 rounded-full border border-neutral-300 px-3 py-1.5 text-sm font-medium text-neutral-700 hover:border-red-700 hover:text-red-700 min-[480px]:block"
             >
               Login
             </Link>
@@ -130,16 +130,63 @@ export default function Header() {
 
           <button
             onClick={() => setMenuOpen(!menuOpen)}
-            className="rounded-md border border-neutral-300 px-3 py-1.5 text-sm font-medium lg:hidden"
+            className="shrink-0 rounded-md border-2 border-neutral-900 px-3 py-2 text-sm font-bold text-neutral-900 lg:hidden"
             aria-label="Toggle menu"
+            aria-expanded={menuOpen}
           >
-            {menuOpen ? "Close" : "Menu"}
+            {menuOpen ? "✕ Close" : "☰ Menu"}
           </button>
         </div>
       </div>
 
       {menuOpen && (
         <nav className="border-t border-neutral-200 bg-white px-4 py-3 lg:hidden">
+          <div className="mb-3 flex flex-wrap items-center gap-2 md:hidden">
+            <span className="text-xs font-bold uppercase tracking-wider text-neutral-500">
+              Currency
+            </span>
+            <div
+              className="flex items-center rounded-full border border-neutral-300 p-0.5"
+              title="Choose your currency"
+            >
+              {REGIONS.map((r) => (
+                <button
+                  key={r.code}
+                  onClick={() => setRegion(r.code)}
+                  className={
+                    region === r.code
+                      ? "rounded-full bg-red-700 px-3 py-1.5 text-xs font-semibold text-white"
+                      : "rounded-full px-3 py-1.5 text-xs font-medium text-neutral-600 hover:text-red-700"
+                  }
+                >
+                  {r.label}
+                </button>
+              ))}
+            </div>
+            <Link
+              href="/cart"
+              onClick={() => setMenuOpen(false)}
+              className="rounded-full border border-neutral-300 px-3 py-1.5 text-sm font-medium text-neutral-700"
+            >
+              Cart{count > 0 ? ` (${count})` : ""}
+            </Link>
+            {status === "authenticated" ? (
+              <button
+                onClick={() => signOut({ callbackUrl: "/" })}
+                className="rounded-full border border-neutral-300 px-3 py-1.5 text-sm font-medium text-neutral-700 min-[480px]:hidden"
+              >
+                Log out
+              </button>
+            ) : (
+              <Link
+                href="/login"
+                onClick={() => setMenuOpen(false)}
+                className="rounded-full border border-neutral-300 px-3 py-1.5 text-sm font-medium text-neutral-700 min-[480px]:hidden"
+              >
+                Login
+              </Link>
+            )}
+          </div>
           <div className="grid grid-cols-2 gap-2">
             {NAV.map((item) => (
               <Link
