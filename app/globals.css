@@ -4,6 +4,35 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+img,
+video,
+iframe,
+table {
+  max-width: 100%;
+}
+
+/* Mobile: long words/links never widen the page (Sir, 1 Jan 2027) */
+.blog-scope {
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 640px) {
+  .blog-scope h1 {
+    font-size: 1.65rem;
+    line-height: 1.3;
+  }
+  .blog-scope h2 {
+    font-size: 1.3rem;
+    line-height: 1.35;
+  }
 }
 
 body {

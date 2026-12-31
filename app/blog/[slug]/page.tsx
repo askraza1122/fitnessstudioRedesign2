@@ -28,7 +28,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   if (!post) notFound();
   const url = `https://fitnessstudiopk.com/blog/${post.slug}`;
   return (
-    <article className="blog-scope mx-auto max-w-3xl px-4 py-14">
+    <article className="blog-scope mx-auto max-w-3xl px-4 pb-28 pt-14 md:pb-14">
       <p className="kicker">{post.course}</p>
       <h1 className="mt-2 text-3xl font-semibold leading-snug tracking-normal md:text-4xl text-neutral-900">{post.title}</h1>
       <p className="mt-4 text-sm font-medium text-neutral-500">{post.readingMinutes} min read · Miss Ayeesha Muzammil, Fitness Studio · WhatsApp keyword: {post.whatsappKeyword}</p>
@@ -70,8 +70,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   <tbody>
                     {post.routine.map((r) => (
                       <tr key={r.time} className="border-t border-neutral-100">
-                        <th className="w-32 p-4 align-top font-bold text-red-700">{r.time}</th>
-                        <td className="p-4 leading-relaxed text-neutral-700">{r.action}</td>
+                        <th className="w-24 p-3 align-top font-bold text-red-700 sm:w-32 sm:p-4">{r.time}</th>
+                        <td className="p-3 leading-relaxed text-neutral-700 sm:p-4">{r.action}</td>
                       </tr>
                     ))}
                   </tbody>

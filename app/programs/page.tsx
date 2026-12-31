@@ -10,7 +10,7 @@ export default function ProgramsPage() {
           <p className="inline-block rounded-full bg-calm px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-white">
             6 programs · {COURSE_DURATION} each
           </p>
-          <h1 className="mt-5 font-display text-6xl leading-[0.95] text-neutral-900 md:text-8xl">
+          <h1 className="mt-5 font-display text-5xl leading-[0.95] text-neutral-900 sm:text-6xl md:text-8xl">
             Training <span className="text-outline-red">Programs</span>
           </h1>
           <p className="mt-5 max-w-3xl text-lg leading-relaxed text-neutral-600">

@@ -85,7 +85,7 @@ export function StickyWhatsApp({ waHref, keyword }: { waHref: string; keyword: s
       href={waHref}
       target="_blank"
       rel="noreferrer"
-      className="fixed bottom-4 right-4 z-50 rounded-full bg-green-600 px-5 py-3 text-sm font-bold text-white shadow-lg hover:bg-green-700 md:hidden"
+      className="fixed bottom-4 left-4 z-40 max-w-[calc(100vw-7rem)] truncate rounded-full bg-green-600 px-5 py-3 text-sm font-bold text-white shadow-lg hover:bg-green-700 md:hidden"
     >
       WhatsApp: {keyword}
     </a>
