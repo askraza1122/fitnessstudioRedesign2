@@ -12,6 +12,59 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  slug: "bridal-posture-confidence-daily-habits-before-marriage",
+  title: "Bridal Posture and Confidence: Simple Daily Habits Before Marriage",
+  metaTitle: "Bridal Posture Exercises at Home for Confidence",
+  description: "Bridal posture exercises at home for women before marriage: simple daily habits for shoulders, back, breathing and confidence, with a calm routine table.",
+  keyword: "bridal posture exercises at home",
+  course: "Pre-Marriage Program", courseHref: "/programs/pre-marriage-quick-weight-loss", whatsappKeyword: "BRIDE",
+  date: "2027-01-01", readingMinutes: 6,
+  image: "/training/prog-pre-marriage.webp", imageAlt: "Pre-Marriage program at Fitness Studio, bridal posture exercises at home for women",
+  hookQuestion: "In your wedding photos, do your shoulders roll forward and your neck look tired, even when your dress is beautiful?",
+  hookAnswer: "Posture is a habit, not a talent. A few calm minutes a day can help you stand taller and feel more confident before marriage.",
+  selfCheck: ["My shoulders roll forward when I sit or stand", "My neck and upper back feel tired after shopping", "I look down at my phone for long hours", "I feel shy or tense in photos", "I have no daily posture or breathing practice"],
+  selfCheckResult: "Ticked 3 or more? Start with the 10-minute daily routine below. Small, gentle and daily works better than one hard session.",
+  pullQuote: "Confidence is not only the dress. It is how calmly you stand, breathe and smile in it.",
+  routine: [
+    { time: "Morning, 2 minutes", action: "Wall stand: heels, hips and shoulders near the wall, chin level, slow breathing" },
+    { time: "Midday, 2 minutes", action: "Shoulder rolls and chest opening stretch, gentle and pain free" },
+    { time: "Afternoon, 3 minutes", action: "Indoor walk with tall posture, relaxed arms and comfortable shoes" },
+    { time: "Evening, 2 minutes", action: "Neck stretch and upper back stretch, slow on both sides" },
+    { time: "Night, 1 minute", action: "Slow breathing before sleep, shoulders down and jaw relaxed" },
+  ],
+  sharePrompt: "Know a bride preparing for her wedding? Save this guide and send it to her on WhatsApp so she can start her posture practice today.",
+  intro: [
+    "Wedding preparation is busy: shopping, fittings, guests and family dinners. In the middle of all this, posture is easy to forget, yet it changes how your dress sits, how fresh you look in photos, and how confident you feel walking into a room.",
+    "These bridal posture exercises at home are simple daily habits for women before marriage, guided in Urdu by Miss Ayeesha Muzammil at Fitness Studio. No gym, no hard workout and no fixed weight promise. Just gentle movement you can repeat every day in Saudi Arabia, the UAE or Pakistan.",
+  ],
+  sections: [
+    { heading: "Why posture matters before marriage", paragraphs: [
+      "Long hours on the phone, sitting during functions and carrying shopping bags can pull the shoulders forward and tire the neck and upper back. When you stand tall with shoulders back and down and chin level, breathing feels easier and your outfit falls more neatly.",
+      "Miss Ayeesha guides brides in simple Urdu words, with home-based practice that fits a busy wedding month. The aim is calm confidence, not pressure, and never a crash diet or a guaranteed result.",
+    ]},
+    { heading: "Your 10-minute bridal posture routine", paragraphs: [
+      "Start with a wall stand for 2 minutes: stand near a wall, keep your chin level, let your shoulders relax down, and breathe slowly. At midday, do gentle shoulder rolls and a chest opening stretch. In the afternoon, walk indoors for 3 minutes with tall posture and relaxed arms.",
+      "In the evening, stretch your neck and upper back slowly on both sides. Before sleep, take 1 minute of slow breathing with shoulders down. Keep every movement gentle and pain free, and stop if you feel sharp pain, dizziness or discomfort.",
+    ], list: ["Wall stand with slow breathing, 2 minutes", "Shoulder rolls and chest opening stretch, 2 minutes", "Indoor walk with tall posture, 3 minutes", "Neck and upper back stretch, 2 minutes", "Slow breathing before sleep, 1 minute"]},
+    { heading: "Daily habits that protect your posture", paragraphs: [
+      "Hold your phone a little higher so your neck does not bend for hours. Sit with your feet flat and your back supported during long functions. Choose comfortable shoes for shopping days, drink water through the day, eat regular meals and protect your sleep, because tiredness shows in posture and on the face.",
+      "Please check with your doctor before starting or increasing exercise if you have a medical condition, joint pain, back or neck problems, or if you are taking medicine. If you are pregnant, exercise only with your doctor's permission, and do not start if your doctor has advised rest. This guidance supports your daily routine; it does not diagnose or treat any condition.",
+    ]},
+    { heading: "How the 4-week Pre-Marriage course supports you", paragraphs: [
+      "The Fitness Studio Pre-Marriage Program runs for 4 weeks in Urdu, with guidance on routine, posture, movement and confidence for brides at home in Saudi Arabia and the UAE. The course fee is 200 SAR in Saudi Arabia and 200 AED in the UAE. You create your own account, and our team confirms payment and batch details with you on WhatsApp.",
+    ]},
+  ],
+  checklist: ["Wall stand posture practice done today", "Shoulders rolled and chest opened gently", "Indoor walk with tall posture completed", "Phone held higher, neck breaks taken", "Regular meals, water and fixed sleep time kept"],
+  faqs: [
+    { q: "How long should bridal posture practice take each day?", a: "About 10 gentle minutes is a calm start. Daily practice matters more than one long session." },
+    { q: "Do I need a gym or equipment?", a: "No. A wall, a little floor space and comfortable shoes are enough for this routine at home." },
+    { q: "Will posture practice change my weight before the wedding?", a: "No fixed weight change is promised. The routine supports posture, breathing and confidence as part of healthy daily habits." },
+    { q: "What is the course fee and duration?", a: "4 weeks, 200 SAR in Saudi Arabia and 200 AED in the UAE." },
+  ],
+  disclaimer: "Doctor disclaimer: This article is general guidance for daily posture and movement. It does not diagnose or treat any medical condition. Please follow your own doctor for diagnosis and treatment, check with your doctor before increasing exercise if you have a medical condition or back, neck or joint pain, and if you are pregnant, exercise only with your doctor's permission.",
+  whatsappLine: "Message BRIDE on WhatsApp for course details: +92 324 4696424",
+},
+{
   slug: "indoor-exercise-gulf-heat-15-minutes-home",
   title: "Indoor Exercise in Gulf Heat: 15 Minutes at Home, No Equipment",
   metaTitle: "Indoor Exercise in Gulf Heat: 15 Minutes at Home",
